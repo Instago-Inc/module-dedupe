@@ -1,0 +1,16 @@
+{
+  "name": "@instago/dedupe",
+  "version": "1.0.1",
+  "description": "Module dedupe",
+  "main": "index.js",
+  "license": "SEE LICENSE IN LICENSE",
+  "keywords": [
+    "instago",
+    "dedupe"
+  ],
+  "files": [
+    "index.js",
+    "ReadMe.MD",
+    "LICENSE"
+  ]
+}
